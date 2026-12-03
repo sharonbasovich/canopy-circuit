@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#141d16"/><path d="M0 572Q275 488 557 630H0z" fill="#1c2b1d"/>
+<rect x="68" y="65" width="1064" height="500" rx="32" fill="#1c2a1e" stroke="#43563a" stroke-width="3"/>
+<text x="120" y="168" font-family="sans-serif" font-size="24" letter-spacing="8" fill="#e2ec92">A POCKET GARDEN PUZZLE</text>
+<text x="115" y="301" font-family="serif" font-size="95" fill="#f2f5dc">Canopy</text>
+<text x="119" y="402" font-family="serif" font-style="italic" font-size="93" fill="#b6d88c">Circuit</text>
+<text x="120" y="485" font-family="sans-serif" font-size="27" fill="#bdcbb6">One seed. Fourteen leaves.</text>
+<defs><rect id="cell" width="68" height="68" rx="12"/><path id="leaf" d="M13 49Q9 20 49 10Q56 45 27 56Q24 56 24 51L37 27L20 48Q16 52 13 49Z"/>
+<g id="leafcell"><use href="#cell" fill="#496939"/><use href="#leaf" fill="#dbed9f"/></g><g id="dewcell"><use href="#cell" fill="#2d5350"/><path d="M34 11C28 25 14 35 18 46A17 17 0 0 0 50 46C54 36 42 24 34 11Z" fill="#9cdbd5"/></g></defs>
+<g transform="translate(704 125)" fill="#29392d"><use href="#dewcell"/><use href="#leafcell" x="78"/><use href="#cell" x="156"/><use href="#cell" x="234"/><use href="#cell" x="312"/><use href="#cell" y="78"/><use href="#leafcell" x="78" y="78"/><use href="#leafcell" x="156" y="78"/><use href="#cell" x="234" y="78"/><use href="#dewcell" x="312" y="78"/><use href="#cell" y="156"/><use href="#cell" x="78" y="156"/><use href="#leafcell" x="156" y="156"/><use href="#leafcell" x="234" y="156"/><use href="#leafcell" x="312" y="156"/><use href="#cell" y="234"/><use href="#cell" x="78" y="234"/><use href="#leafcell" x="156" y="234"/><use href="#cell" x="234" y="234"/><use href="#cell" x="312" y="234"/><use href="#cell" y="312"/><use href="#cell" x="78" y="312"/><use href="#dewcell" x="156" y="312"/><use href="#cell" x="234" y="312"/><use href="#cell" x="312" y="312"/></g>
+</svg>
